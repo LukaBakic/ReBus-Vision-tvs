@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ReBus TV</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #e9eef3;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+
+        nav a {
+            color: #d9d9d9;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: #00c3ff;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #00c3ff, #0077ff);
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .hero h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 14px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+            text-align: center;
+            transition: 0.25s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 28px rgba(0,0,0,0.25);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 20px;
+            background: #0077ff;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #00c3ff;
+        }
+
+        footer {
+            background: #0d0d0d;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ReBus TV</h1>
+    <nav>
+        <a href="#qled">QLED TVs</a>
+        <a href="#oled">OLED TVs</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Premium QLED & OLED Televisions</h2>
+    <p>Sharper, brighter, and more luxurious than ever.</p>
+</section>
+
+<h2 id="qled" style="text-align:center; margin-top:40px;">QLED Models</h2>
+
+<div class="grid">
+    <div class="card">
+        <h3>ReBus QLED X95</h3>
+        <p>65" – $2,199</p>
+        <p>75" – $2,799</p>
+        <p>85" – $3,499</p>
+    </div>
+
+    <div class="card">
+        <h3>ReBus QLED Ultra QX120</h3>
+        <p>65" – $2,499</p>
+        <p>75" – $3,099</p>
+        <p>85" – $3,899</p>
+    </div>
+</div>
+
+<h2 id="oled" style="text-align:center; margin-top:40px;">OLED Models</h2>
+
+<div class="grid">
+    <div class="card">
+        <h3>ReBus OLED Z9</h3>
+        <p>55" – $2,799</p>
+        <p>65" – $3,299</p>
+        <p>77" – $4,199</p>
+    </div>
+
+    <div class="card">
+        <h3>ReBus OLED Infinity ZX200</h3>
+        <p>65" – $3,499</p>
+        <p>77" – $4,499</p>
+        <p>83" – $5,299</p>
+    </div>
+</div>
+
+<h2 id="contact" style="text-align:center; margin-top:40px;">Contact Us</h2>
+
+<div class="grid">
+    <div class="card" style="width:350px;">
+        <p>Email: support@rebustv.com</p>
+        <p>Phone: 800-555-REBUS</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 ReBus TV</p>
+</footer>
+
+</body>
+</html>
